@@ -1,7 +1,5 @@
 # fuzzy-pancake
-(Repository name): gold-game
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<!DOCTYPE html><html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -40,26 +38,14 @@ button {
 </style>
 </head>
 <body>
-
 <h1>👑 GOLD GAME</h1>
 <p>بازی آنلاین حکم</p>
-
 <div class="box">
 <h2>به گلد گیم خوش آمدید</h2>
 <p>با دوستانت بازی کن و امتیاز بگیر!</p>
-
-<button onclick="alert('به‌زودی فعال می‌شود')">
-ساخت اتاق 🎮
-</button>
-
-<button onclick="alert('به‌زودی فعال می‌شود')">
-پیوستن به اتاق 👥
-</button>
-
-<button onclick="alert('به‌زودی فعال می‌شود')">
-جدول امتیازات 🏆
-</button>
+<button onclick="alert('به‌زودی فعال می‌شود')">ساخت اتاق 🎮</button>
+<button onclick="alert('به‌زودی فعال می‌شود')">پیوستن به اتاق 👥</button>
+<button onclick="alert('به‌زودی فعال می‌شود')">جدول امتیازات 🏆</button>
 </div>
-
 </body>
 </html>
