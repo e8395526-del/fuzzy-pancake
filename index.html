@@ -1,23 +1,71 @@
-
+<!DOCTYPE html><html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOLD GAME</title>
+<style>
+body {
+  background: #111;
+  color: white;
+  font-family: Tahoma;
+  text-align: center;
+  padding: 25px;
+}
+h1 { color: gold; }
+.box {
+  background: #222;
+  border: 2px solid gold;
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 30px;
+}
+button {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 12px;
+  background: gold;
+  font-size: 18px;
+  font-weight: bold;
+}
+input {
+  padding: 14px;
+  width: 85%;
+  margin: 10px;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body><h1>👑 GOLD GAME</h1><div class="box">
 <h2>بازی آنلاین حکم</h2>
 <p>به گلد گیم خوش آمدید!</p>
 <p>با دوستانت بازی کن و امتیاز بگیر.</p><button onclick="createRoom()">ساخت اتاق 🎮</button>
 <button onclick="joinRoom()">پیوستن به اتاق 👥</button>
 <button onclick="scores()">جدول امتیازات 🏆</button>
 
-<div id="result"></div><script>
-function createRoom(){
-let code=Math.random().toString(36).substring(2,8).toUpperCase();
-document.getElementById("result").innerHTML="کد اتاق شما: "+code;
+<div id="result"></div>
+</div><script>
+function createRoom() {
+  let code = Math.random().toString(36).substring(2,8).toUpperCase();
+  document.getElementById("result").innerHTML =
+  "کد اتاق شما: " + code;
 }
-function joinRoom(){
-document.getElementById("result").innerHTML="<input id='code' placeholder='کد اتاق را وارد کن'><button onclick='enterRoom()'>ورود</button>";
+
+function joinRoom() {
+  document.getElementById("result").innerHTML =
+  "<input id='code' placeholder='کد اتاق را وارد کن'>" +
+  "<button onclick='enterRoom()'>ورود</button>";
 }
-function enterRoom(){
-alert("کد اتاق: "+document.getElementById("code").value);
+
+function enterRoom() {
+  alert("کد وارد شده: " + document.getElementById("code").value);
 }
-function scores(){
-document.getElementById("result").innerHTML="🏆 جدول امتیازات";
+
+function scores() {
+  document.getElementById("result").innerHTML =
+  "🏆 جدول امتیازات";
 }
-</script></div>
-</body>
+</script></body>
+</html>
